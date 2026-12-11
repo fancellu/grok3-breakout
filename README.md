@@ -19,4 +19,4 @@ I got index.html out of it
 
 ### Preview
 
-[Click here to Preview](http://htmlpreview.github.io/?https://github.com/fancellu/grok3-breakout/blob/main/index.html)
+[Click here to Preview](https://fancellu.github.io/grok3-breakout/)
